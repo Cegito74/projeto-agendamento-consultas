@@ -1,4 +1,4 @@
-\# Projeto de Agendamento de Consultas Médicas
+# Projeto de Agendamento de Consultas Médicas
 
 
 
@@ -6,7 +6,7 @@ Atividade prática desenvolvida com apoio de Inteligência Artificial Generativa
 
 
 
-\## 1. Descrição do projeto
+## 1. Descrição do projeto
 
 
 
@@ -18,59 +18,53 @@ O projeto encontra-se em fase intermediária de desenvolvimento, com uma equipe 
 
 
 
-\## 2. Objetivos da atividade
+## 2. Objetivos da atividade
 
 
 
-\- Identificar possíveis riscos relacionados ao projeto.
+- Identificar possíveis riscos relacionados ao projeto.
 
-\- Analisar qualitativamente a probabilidade e o impacto dos riscos.
+- Analisar qualitativamente a probabilidade e o impacto dos riscos.
 
-\- Definir estratégias de resposta aos riscos identificados.
+- Definir estratégias de resposta aos riscos identificados.
 
-\- Elaborar uma comunicação direcionada aos stakeholders.
+- Elaborar uma comunicação direcionada aos stakeholders.
 
-\- Aplicar a Inteligência Artificial Generativa como ferramenta de apoio à gerência de projetos.
-
-
-
-\## 3. Tecnologias e ferramentas utilizadas
+- Aplicar a Inteligência Artificial Generativa como ferramenta de apoio à gerência de projetos.
 
 
 
-\- Inteligência Artificial Generativa (ChatGPT).
-
-\- Markdown.
-
-\- Git.
-
-\- GitHub.
-
-\- Windows PowerShell.
+## 3. Tecnologias e ferramentas utilizadas
 
 
 
-\## 4. Estrutura do repositório
+- Inteligência Artificial Generativa (ChatGPT).
+
+- Markdown.
+
+- Git.
+
+- GitHub.
+
+- Windows PowerShell.
+
+
+
+## 4. Estrutura do repositório
 
 
 
 | Arquivo | Descrição |
-
 |---|---|
-
 | README.md | Apresentação e documentação geral da atividade |
-
 | \[riscos/identificacao.md](riscos/identificacao.md) | Identificação dos riscos |
-
 | \[riscos/analise.md](riscos/analise.md) | Análise qualitativa dos riscos |
-
 | \[riscos/respostas.md](riscos/respostas.md) | Estratégias de resposta aos riscos |
-
 | \[comunicacao/status-stakeholders.md](comunicacao/status-stakeholders.md) | Comunicação direcionada aos stakeholders |
 
 
 
-\## 5. Gerenciamento de riscos
+## 5. Gerenciamento de riscos
 
 
 
@@ -78,15 +72,15 @@ Os principais riscos identificados foram:
 
 
 
-\- Instabilidade na integração com o sistema de prontuário.
+- Instabilidade na integração com o sistema de prontuário.
 
-\- Retrabalho decorrente da documentação insuficiente da API.
+- Retrabalho decorrente da documentação insuficiente da API.
 
-\- Expansão não controlada do escopo.
+- Expansão não controlada do escopo.
 
-\- Atrasos nas entregas devido à sobrecarga da equipe.
+- Atrasos nas entregas devido à sobrecarga da equipe.
 
-\- Possibilidade de defeitos não detectados durante os testes.
+- Possibilidade de defeitos não detectados durante os testes.
 
 
 
@@ -94,7 +88,7 @@ A estratégia de resposta considerada prioritária foi a mitigação dos riscos 
 
 
 
-\## 6. Utilização da Inteligência Artificial Generativa
+## 6. Utilização da Inteligência Artificial Generativa
 
 
 
@@ -102,21 +96,21 @@ A Inteligência Artificial Generativa foi utilizada como ferramenta de apoio par
 
 
 
-\- Identificar e organizar os riscos.
+- Identificar e organizar os riscos.
 
-\- Analisar possíveis impactos e fatores condicionantes.
+- Analisar possíveis impactos e fatores condicionantes.
 
-\- Elaborar uma matriz qualitativa de probabilidade e impacto.
+- Elaborar uma matriz qualitativa de probabilidade e impacto.
 
-\- Propor estratégias de resposta.
+- Propor estratégias de resposta.
 
-\- Elaborar a comunicação para os stakeholders.
+- Elaborar a comunicação para os stakeholders.
 
-\- Organizar e documentar os artefatos produzidos.
+- Organizar e documentar os artefatos produzidos.
 
 
 
-\## 7. Limitações e desafios encontrados
+## 7. Limitações e desafios encontrados
 
 
 
@@ -136,7 +130,7 @@ As estratégias apresentadas são propostas de tratamento, e não ações efetiv
 
 
 
-\## 8. Considerações finais
+## 8. Considerações finais
 
 
 
@@ -152,7 +146,7 @@ Entretanto, a análise crítica, a validação das informações e a responsabil
 
 
 
-\## Referências
+## Referências
 
 
 
