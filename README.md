@@ -57,10 +57,10 @@ O projeto encontra-se em fase intermediária de desenvolvimento, com uma equipe 
 | Arquivo | Descrição |
 |---|---|
 | README.md | Apresentação e documentação geral da atividade |
-| \[riscos/identificacao.md](riscos/identificacao.md) | Identificação dos riscos |
-| \[riscos/analise.md](riscos/analise.md) | Análise qualitativa dos riscos |
-| \[riscos/respostas.md](riscos/respostas.md) | Estratégias de resposta aos riscos |
-| \[comunicacao/status-stakeholders.md](comunicacao/status-stakeholders.md) | Comunicação direcionada aos stakeholders |
+| [riscos/identificacao.md](riscos/identificacao.md) | Identificação dos riscos |
+| [riscos/analise.md](riscos/analise.md) | Análise qualitativa dos riscos |
+| [riscos/respostas.md](riscos/respostas.md) | Estratégias de resposta aos riscos |
+| [comunicacao/status-stakeholders.md](comunicacao/status-stakeholders.md) | Comunicação direcionada aos stakeholders |
 
 
 
